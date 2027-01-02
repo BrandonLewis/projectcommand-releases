@@ -2,13 +2,13 @@
 
 Desktop builds of ProjectCommand, IFC-native project management for heavy civil construction, for Windows and macOS.
 
-## Download 0.8.12
+## Download 0.8.13
 
 | You have | Download | |
 |---|---|---|
-| Windows | [ProjectCommand-0.8.12-Windows-Setup.exe](https://github.com/BrandonLewis/projectcommand-releases/releases/download/v0.8.12/ProjectCommand-0.8.12-Windows-Setup.exe) | Installs for you alone, without admin, and keeps itself up to date. |
-| Windows, nothing installed | [ProjectCommand-0.8.12-Windows-Portable.exe](https://github.com/BrandonLewis/projectcommand-releases/releases/download/v0.8.12/ProjectCommand-0.8.12-Windows-Portable.exe) | Runs as it is, from wherever you keep it. |
-| Mac, Apple silicon or Intel | [ProjectCommand-0.8.12-macOS.dmg](https://github.com/BrandonLewis/projectcommand-releases/releases/download/v0.8.12/ProjectCommand-0.8.12-macOS.dmg) | Open it and drag the app to Applications. |
+| Windows | [ProjectCommand-0.8.13-Windows-Setup.exe](https://github.com/BrandonLewis/projectcommand-releases/releases/download/v0.8.13/ProjectCommand-0.8.13-Windows-Setup.exe) | Installs for you alone, without admin, and keeps itself up to date. |
+| Windows, nothing installed | [ProjectCommand-0.8.13-Windows-Portable.exe](https://github.com/BrandonLewis/projectcommand-releases/releases/download/v0.8.13/ProjectCommand-0.8.13-Windows-Portable.exe) | Runs as it is, from wherever you keep it. |
+| Mac, Apple silicon or Intel | [ProjectCommand-0.8.13-macOS.dmg](https://github.com/BrandonLewis/projectcommand-releases/releases/download/v0.8.13/ProjectCommand-0.8.13-macOS.dmg) | Open it and drag the app to Applications. |
 
 Earlier versions are under [Releases](../../releases).
 
